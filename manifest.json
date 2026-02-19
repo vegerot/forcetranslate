@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Force Translate",
+  "version": "1.0",
+  "description": "Removes translate=no attributes and notranslate classes to allow browser translation of any page.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Remove translation restrictions"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
